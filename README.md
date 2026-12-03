@@ -1,8 +1,7 @@
 # CafeFlow - Cafe Shop Management System
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/4d8ea830-b720-40d3-b9b1-b661c60676fa" />
 
-A comprehensive command-line cafe shop management application built with Dart. This application demonstrates interactive CLI development, collection management, order processing, inventory tracking, and business analytics for modern cafe operations.
-
+A comprehensive command-line cafe shop management application built with Dart. This application demonstrates interactive CLI development, collection management, order processing, inventory tracking, and business analytics for modern cafe operations. 
 ## Project Focus
 
 CafeFlow provides a complete cafe business management solution with:
